@@ -1,0 +1,21 @@
+Creative Commons Attribution 4.0 International
+
+SPDX short identifier: CC-BY-4.0
+Canonical URL: https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+This repository applies CC BY 4.0 to processed data artifacts, result
+summaries, figures, documentation, and paper-adjacent materials unless a file
+states otherwise.
+
+Under CC BY 4.0, users may share and adapt the licensed material for any
+purpose, including commercial use, provided they give appropriate credit,
+provide a link to the license, and indicate if changes were made.
+
+Recommended attribution:
+
+  AnankeLabs, "EXP-003 Commons Analysis Reproducibility Artifacts", 2026.
+  Licensed under Creative Commons Attribution 4.0 International.
+
+This file is a repository-specific license notice. The canonical license text
+is maintained by Creative Commons at the URLs above.

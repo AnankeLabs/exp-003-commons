@@ -1,0 +1,43 @@
+{
+  "experiment": "EXP-003",
+  "title": "Commons stability constraints",
+  "scope": "analysis reproducibility from processed artifacts",
+  "processedArtifacts": [
+    {
+      "path": "data/artifacts/phase2-sweep.json",
+      "bytes": 187099,
+      "sha256": "c9f2a1131876eedd546fde0118b637e890e4536c4db4cd835108ce5860f0a1c6"
+    },
+    {
+      "path": "data/artifacts/phase3-stats.csv",
+      "bytes": 51415,
+      "sha256": "bfe7dfa5f2456a95aa10aaa44bea764853f4a8c382578ce9116e5d56e091ba55"
+    },
+    {
+      "path": "data/artifacts/phase3-stats.json",
+      "bytes": 1436,
+      "sha256": "fe154b71cb9d2a4c291926cb4ee502ea8217dcee80fd4b25a8a2a7d83d37a526"
+    },
+    {
+      "path": "data/artifacts/phase4-institutions.csv",
+      "bytes": 2888655,
+      "sha256": "dec64714081290731067299037c9021d2845a0fc743814aa3887cec0abc32b32"
+    },
+    {
+      "path": "data/artifacts/phase4-institutions.json",
+      "bytes": 10601,
+      "sha256": "e490f095f68c9a7bbbec3977eb473b5b3cea19ecb598afe326226ce03da60e09"
+    }
+  ],
+  "rawArchive": {
+    "status": "pending",
+    "zenodoDoi": "TBD",
+    "fallbackUrl": "TBD",
+    "notes": "Raw simulation outputs are not committed to this repository."
+  },
+  "provenance": {
+    "sourceWorkspace": "kairos-spindle",
+    "sourceDataPath": "kairos-spindle/data/exp-003",
+    "originalEngine": "TypeScript kairos-core"
+  }
+}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "EXP-003 Commons Analysis Reproducibility Artifacts"
+message: "If you use this artifact, cite the associated EXP-003 paper."
+type: dataset
+authors:
+  - family-names: Greefkes
+    given-names: Walter
+date-released: "2026-02-01"
+repository-code: "https://github.com/AnankeLabs/exp-003-commons"
+abstract: "Processed artifacts and validation scripts for reproducing paper-level analysis claims from EXP-003."

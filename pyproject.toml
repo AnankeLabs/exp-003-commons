@@ -1,0 +1,9 @@
+[project]
+name = "exp-003-commons"
+version = "0.1.0"
+description = "Analysis reproducibility artifacts for EXP-003 Commons."
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

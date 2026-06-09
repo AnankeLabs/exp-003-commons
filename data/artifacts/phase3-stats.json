@@ -1,0 +1,58 @@
+{
+  "input": "data/exp-003/phase3-raw.csv",
+  "rows": 160000,
+  "cells": 320,
+  "byFraction": [
+    {
+      "stabilizerFraction": 0,
+      "cells": 64,
+      "meanSurvivalRate": 0,
+      "meanPerCapitaScore": 4.163999999999999,
+      "meanScoreGap": -4.163999999999999
+    },
+    {
+      "stabilizerFraction": 0.25,
+      "cells": 64,
+      "meanSurvivalRate": 0,
+      "meanPerCapitaScore": 4.6681875,
+      "meanScoreGap": -6.507750000000003
+    },
+    {
+      "stabilizerFraction": 0.5,
+      "cells": 64,
+      "meanSurvivalRate": 0.40990624999999997,
+      "meanPerCapitaScore": 139.89003125000005,
+      "meanScoreGap": -577.2988125000002
+    },
+    {
+      "stabilizerFraction": 0.75,
+      "cells": 64,
+      "meanSurvivalRate": 0.41787499999999994,
+      "meanPerCapitaScore": 140.88246874999993,
+      "meanScoreGap": -394.15075000000013
+    },
+    {
+      "stabilizerFraction": 1,
+      "cells": 64,
+      "meanSurvivalRate": 0.4211875,
+      "meanPerCapitaScore": 131.61403125,
+      "meanScoreGap": 131.61403125
+    }
+  ],
+  "byK": [
+    {
+      "agentCount": 4,
+      "cells": 160,
+      "meanSurvivalRate": 0.35025000000000006,
+      "meanPerCapitaScore": 120.50711249999999,
+      "meanLifespan": 368.58776250000017
+    },
+    {
+      "agentCount": 8,
+      "cells": 160,
+      "meanSurvivalRate": 0.14933749999999998,
+      "meanPerCapitaScore": 47.980374999999995,
+      "meanLifespan": 159.30706249999997
+    }
+  ]
+}

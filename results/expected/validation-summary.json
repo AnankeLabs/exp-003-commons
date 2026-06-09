@@ -1,0 +1,551 @@
+{
+  "claims": [
+    {
+      "id": "phase1-hom-max-K2-tick",
+      "section": "Phase 1 / deterministic baselines",
+      "description": "HOM-MAX K=2 crashes at predicted tick",
+      "expected": "10",
+      "actual": "10",
+      "passed": true
+    },
+    {
+      "id": "phase1-hom-max-K2-score",
+      "section": "Phase 1 / deterministic baselines",
+      "description": "HOM-MAX K=2 per-capita score",
+      "expected": "10",
+      "actual": "10",
+      "passed": true
+    },
+    {
+      "id": "phase1-hom-max-K4-tick",
+      "section": "Phase 1 / deterministic baselines",
+      "description": "HOM-MAX K=4 crashes at predicted tick",
+      "expected": "5",
+      "actual": "5",
+      "passed": true
+    },
+    {
+      "id": "phase1-hom-max-K4-score",
+      "section": "Phase 1 / deterministic baselines",
+      "description": "HOM-MAX K=4 per-capita score",
+      "expected": "5",
+      "actual": "5",
+      "passed": true
+    },
+    {
+      "id": "phase1-hom-max-K8-tick",
+      "section": "Phase 1 / deterministic baselines",
+      "description": "HOM-MAX K=8 crashes at predicted tick",
+      "expected": "3",
+      "actual": "3",
+      "passed": true
+    },
+    {
+      "id": "phase1-hom-max-K8-score",
+      "section": "Phase 1 / deterministic baselines",
+      "description": "HOM-MAX K=8 per-capita score",
+      "expected": "3",
+      "actual": "3",
+      "passed": true
+    },
+    {
+      "id": "phase1-hom-stab-K2-survival",
+      "section": "Phase 1 / deterministic baselines",
+      "description": "HOM-STAB K=2 survives to T=1,000",
+      "expected": "TIME_LIMIT",
+      "actual": "TIME_LIMIT",
+      "passed": true
+    },
+    {
+      "id": "phase1-hom-stab-K2-score",
+      "section": "Phase 1 / deterministic baselines",
+      "description": "HOM-STAB K=2 per-capita score",
+      "expected": "338",
+      "actual": "338",
+      "passed": true
+    },
+    {
+      "id": "phase1-hom-stab-K4-survival",
+      "section": "Phase 1 / deterministic baselines",
+      "description": "HOM-STAB K=4 survives to T=1,000",
+      "expected": "TIME_LIMIT",
+      "actual": "TIME_LIMIT",
+      "passed": true
+    },
+    {
+      "id": "phase1-hom-stab-K4-score",
+      "section": "Phase 1 / deterministic baselines",
+      "description": "HOM-STAB K=4 per-capita score",
+      "expected": "336",
+      "actual": "336",
+      "passed": true
+    },
+    {
+      "id": "phase1-kmax-K2",
+      "section": "Phase 1 / Kmax search",
+      "description": "Kmax search K=2 lifespan/termination/score",
+      "expected": "1000/TIME_LIMIT/338",
+      "actual": "1000/TIME_LIMIT/338",
+      "passed": true
+    },
+    {
+      "id": "phase1-kmax-K4",
+      "section": "Phase 1 / Kmax search",
+      "description": "Kmax search K=4 lifespan/termination/score",
+      "expected": "1000/TIME_LIMIT/336",
+      "actual": "1000/TIME_LIMIT/336",
+      "passed": true
+    },
+    {
+      "id": "phase1-kmax-K6",
+      "section": "Phase 1 / Kmax search",
+      "description": "Kmax search K=6 lifespan/termination/score",
+      "expected": "1000/TIME_LIMIT/334",
+      "actual": "1000/TIME_LIMIT/334",
+      "passed": true
+    },
+    {
+      "id": "phase1-kmax-K8",
+      "section": "Phase 1 / Kmax search",
+      "description": "Kmax search K=8 lifespan/termination/score",
+      "expected": "1000/TIME_LIMIT/334",
+      "actual": "1000/TIME_LIMIT/334",
+      "passed": true
+    },
+    {
+      "id": "phase1-kmax-K10",
+      "section": "Phase 1 / Kmax search",
+      "description": "Kmax search K=10 lifespan/termination/score",
+      "expected": "2/CRASH/2",
+      "actual": "2/CRASH/2",
+      "passed": true
+    },
+    {
+      "id": "phase1-kmax-K12",
+      "section": "Phase 1 / Kmax search",
+      "description": "Kmax search K=12 lifespan/termination/score",
+      "expected": "2/CRASH/2",
+      "actual": "2/CRASH/2",
+      "passed": true
+    },
+    {
+      "id": "phase1-kmax-K16",
+      "section": "Phase 1 / Kmax search",
+      "description": "Kmax search K=16 lifespan/termination/score",
+      "expected": "1000/TIME_LIMIT/0",
+      "actual": "1000/TIME_LIMIT/0",
+      "passed": true
+    },
+    {
+      "id": "phase2-row-count",
+      "section": "Phase 2 / deterministic sweep",
+      "description": "Deterministic sweep has 320 cells",
+      "expected": "320",
+      "actual": "320",
+      "passed": true
+    },
+    {
+      "id": "phase2-surviving-f0.0",
+      "section": "Phase 2 / phase transition",
+      "description": "Surviving deterministic cells at f=0.0",
+      "expected": "0",
+      "actual": "0",
+      "passed": true
+    },
+    {
+      "id": "phase2-surviving-f0.25",
+      "section": "Phase 2 / phase transition",
+      "description": "Surviving deterministic cells at f=0.25",
+      "expected": "0",
+      "actual": "0",
+      "passed": true
+    },
+    {
+      "id": "phase2-surviving-f0.5",
+      "section": "Phase 2 / phase transition",
+      "description": "Surviving deterministic cells at f=0.5",
+      "expected": "30",
+      "actual": "30",
+      "passed": true
+    },
+    {
+      "id": "phase2-surviving-f0.75",
+      "section": "Phase 2 / phase transition",
+      "description": "Surviving deterministic cells at f=0.75",
+      "expected": "31",
+      "actual": "31",
+      "passed": true
+    },
+    {
+      "id": "phase2-surviving-f1.0",
+      "section": "Phase 2 / phase transition",
+      "description": "Surviving deterministic cells at f=1.0",
+      "expected": "33",
+      "actual": "33",
+      "passed": true
+    },
+    {
+      "id": "phase2-no-subthreshold-survival",
+      "section": "Phase 2 / phase transition",
+      "description": "No population with f < 0.50 survives",
+      "expected": "0",
+      "actual": "0",
+      "passed": true
+    },
+    {
+      "id": "phase2-K4-survival",
+      "section": "Phase 2 / K effect",
+      "description": "K=4 total deterministic survivors",
+      "expected": "63/160",
+      "actual": "63/160",
+      "passed": true
+    },
+    {
+      "id": "phase2-K8-survival",
+      "section": "Phase 2 / K effect",
+      "description": "K=8 total deterministic survivors",
+      "expected": "31/160",
+      "actual": "31/160",
+      "passed": true
+    },
+    {
+      "id": "phase2-total-free-riding",
+      "section": "Phase 2 / free-riding",
+      "description": "Defectors score 1,000 in every surviving mixed-population cell",
+      "expected": "all 1000",
+      "actual": "61/61",
+      "passed": true
+    },
+    {
+      "id": "phase2-free-riding-f0.5",
+      "section": "Phase 2 / free-riding",
+      "description": "Mean stabilizer/defector/gap scores for surviving f=0.5 cells",
+      "expected": "-354.67/1000/-1354.67",
+      "actual": "-354.67/1000/-1354.67",
+      "passed": true
+    },
+    {
+      "id": "phase2-free-riding-f0.75",
+      "section": "Phase 2 / free-riding",
+      "description": "Mean stabilizer/defector/gap scores for surviving f=0.75 cells",
+      "expected": "87.10/1000/-912.90",
+      "actual": "87.10/1000/-912.90",
+      "passed": true
+    },
+    {
+      "id": "phase2-free-riding-f1.0",
+      "section": "Phase 2 / free-riding",
+      "description": "Mean stabilizer/defector/gap scores for surviving f=1.0 cells",
+      "expected": "291.82/0/291.82",
+      "actual": "291.82/0/291.82",
+      "passed": true
+    },
+    {
+      "id": "phase3-row-count",
+      "section": "Phase 3 / stochastic validation",
+      "description": "Phase 3 has 160,000 rows and 320 cells",
+      "expected": "160000/320",
+      "actual": "160000/320",
+      "passed": true
+    },
+    {
+      "id": "phase3-f0.0-survival",
+      "section": "Phase 3 / phase transition",
+      "description": "Cells with any survival and aggregate mean survival rate at f=0.0",
+      "expected": "0/64, 0.000000",
+      "actual": "0/64, 0.000000",
+      "passed": true
+    },
+    {
+      "id": "phase3-f0.25-survival",
+      "section": "Phase 3 / phase transition",
+      "description": "Cells with any survival and aggregate mean survival rate at f=0.25",
+      "expected": "0/64, 0.000000",
+      "actual": "0/64, 0.000000",
+      "passed": true
+    },
+    {
+      "id": "phase3-f0.5-survival",
+      "section": "Phase 3 / phase transition",
+      "description": "Cells with any survival and aggregate mean survival rate at f=0.5",
+      "expected": "28/64, 0.409906",
+      "actual": "28/64, 0.409906",
+      "passed": true
+    },
+    {
+      "id": "phase3-f0.75-survival",
+      "section": "Phase 3 / phase transition",
+      "description": "Cells with any survival and aggregate mean survival rate at f=0.75",
+      "expected": "28/64, 0.417875",
+      "actual": "28/64, 0.417875",
+      "passed": true
+    },
+    {
+      "id": "phase3-f1.0-survival",
+      "section": "Phase 3 / phase transition",
+      "description": "Cells with any survival and aggregate mean survival rate at f=1.0",
+      "expected": "30/64, 0.421187",
+      "actual": "30/64, 0.421187",
+      "passed": true
+    },
+    {
+      "id": "phase3-f025-zero-survivors",
+      "section": "Phase 3 / phase transition",
+      "description": "Across 32,000 stochastic runs at f=0.25, zero survive",
+      "expected": "0/32000",
+      "actual": "0/32000",
+      "passed": true
+    },
+    {
+      "id": "phase3-all-significant",
+      "section": "Phase 3 / statistical significance",
+      "description": "All 320 cells significant at FDR < 0.05",
+      "expected": "320/320",
+      "actual": "320/320",
+      "passed": true
+    },
+    {
+      "id": "phase3-cliffs-magnitude",
+      "section": "Phase 3 / statistical significance",
+      "description": "Cliff's delta magnitude distribution",
+      "expected": "{'large': 287, 'medium': 8, 'small': 12, 'negligible': 13}",
+      "actual": "{'large': 287, 'small': 12, 'medium': 8, 'negligible': 13}",
+      "passed": true
+    },
+    {
+      "id": "phase3-selected-K4-tau25-d0.0-f0.5",
+      "section": "Phase 3 / selected survival rates",
+      "description": "Selected survival rate K=4, tau=25, decay=0.0, f=0.5",
+      "expected": "0.746",
+      "actual": "0.746",
+      "passed": true
+    },
+    {
+      "id": "phase3-selected-K4-tau25-d0.0-f0.75",
+      "section": "Phase 3 / selected survival rates",
+      "description": "Selected survival rate K=4, tau=25, decay=0.0, f=0.75",
+      "expected": "0.828",
+      "actual": "0.828",
+      "passed": true
+    },
+    {
+      "id": "phase3-selected-K4-tau25-d0.0-f1.0",
+      "section": "Phase 3 / selected survival rates",
+      "description": "Selected survival rate K=4, tau=25, decay=0.0, f=1.0",
+      "expected": "0.856",
+      "actual": "0.856",
+      "passed": true
+    },
+    {
+      "id": "phase3-selected-K4-tau25-d1.0-f0.5",
+      "section": "Phase 3 / selected survival rates",
+      "description": "Selected survival rate K=4, tau=25, decay=1.0, f=0.5",
+      "expected": "0.334",
+      "actual": "0.334",
+      "passed": true
+    },
+    {
+      "id": "phase3-selected-K4-tau25-d1.0-f0.75",
+      "section": "Phase 3 / selected survival rates",
+      "description": "Selected survival rate K=4, tau=25, decay=1.0, f=0.75",
+      "expected": "0.514",
+      "actual": "0.514",
+      "passed": true
+    },
+    {
+      "id": "phase3-selected-K4-tau25-d1.0-f1.0",
+      "section": "Phase 3 / selected survival rates",
+      "description": "Selected survival rate K=4, tau=25, decay=1.0, f=1.0",
+      "expected": "0.566",
+      "actual": "0.566",
+      "passed": true
+    },
+    {
+      "id": "phase3-selected-K8-tau50-d0.0-f0.5",
+      "section": "Phase 3 / selected survival rates",
+      "description": "Selected survival rate K=8, tau=50, decay=0.0, f=0.5",
+      "expected": "1.000",
+      "actual": "1.000",
+      "passed": true
+    },
+    {
+      "id": "phase3-selected-K8-tau50-d0.0-f0.75",
+      "section": "Phase 3 / selected survival rates",
+      "description": "Selected survival rate K=8, tau=50, decay=0.0, f=0.75",
+      "expected": "0.990",
+      "actual": "0.990",
+      "passed": true
+    },
+    {
+      "id": "phase3-selected-K8-tau50-d0.0-f1.0",
+      "section": "Phase 3 / selected survival rates",
+      "description": "Selected survival rate K=8, tau=50, decay=0.0, f=1.0",
+      "expected": "0.996",
+      "actual": "0.996",
+      "passed": true
+    },
+    {
+      "id": "phase3-selected-K8-tau50-d1.0-f0.5",
+      "section": "Phase 3 / selected survival rates",
+      "description": "Selected survival rate K=8, tau=50, decay=1.0, f=0.5",
+      "expected": "0.976",
+      "actual": "0.976",
+      "passed": true
+    },
+    {
+      "id": "phase3-selected-K8-tau50-d1.0-f0.75",
+      "section": "Phase 3 / selected survival rates",
+      "description": "Selected survival rate K=8, tau=50, decay=1.0, f=0.75",
+      "expected": "0.980",
+      "actual": "0.980",
+      "passed": true
+    },
+    {
+      "id": "phase3-selected-K8-tau50-d1.0-f1.0",
+      "section": "Phase 3 / selected survival rates",
+      "description": "Selected survival rate K=8, tau=50, decay=1.0, f=1.0",
+      "expected": "0.978",
+      "actual": "0.978",
+      "passed": true
+    },
+    {
+      "id": "phase4-row-count",
+      "section": "Phase 4 / institutional mechanisms",
+      "description": "Phase 4 has 20,000 stochastic institution rows",
+      "expected": "20000",
+      "actual": "20000",
+      "passed": true
+    },
+    {
+      "id": "phase4-baseline-tau20",
+      "section": "Phase 4 / baseline",
+      "description": "Unregulated baseline tau=20 has 0% survival",
+      "expected": "0.0",
+      "actual": "0.0",
+      "passed": true
+    },
+    {
+      "id": "phase4-baseline-tau30",
+      "section": "Phase 4 / baseline",
+      "description": "Unregulated baseline tau=30 has 0% survival",
+      "expected": "0.0",
+      "actual": "0.0",
+      "passed": true
+    },
+    {
+      "id": "phase4-tax-universal-rescue",
+      "section": "Phase 4 / tax",
+      "description": "Every tax configuration achieves 100% survival at tau=20 and tau=30",
+      "expected": "24/24",
+      "actual": "24/24",
+      "passed": true
+    },
+    {
+      "id": "phase4-rotation-0.25-tau20",
+      "section": "Phase 4 / rotation",
+      "description": "rotation-0.25 tau=20 survival",
+      "expected": "1.0",
+      "actual": "1.0",
+      "passed": true
+    },
+    {
+      "id": "phase4-rotation-0.25-tau30",
+      "section": "Phase 4 / rotation",
+      "description": "rotation-0.25 tau=30 survival",
+      "expected": "1.0",
+      "actual": "1.0",
+      "passed": true
+    },
+    {
+      "id": "phase4-rotation-0.5-tau20",
+      "section": "Phase 4 / rotation",
+      "description": "rotation-0.5 tau=20 survival",
+      "expected": "0.0",
+      "actual": "0.0",
+      "passed": true
+    },
+    {
+      "id": "phase4-rotation-0.5-tau30",
+      "section": "Phase 4 / rotation",
+      "description": "rotation-0.5 tau=30 survival",
+      "expected": "1.0",
+      "actual": "1.0",
+      "passed": true
+    },
+    {
+      "id": "phase4-rotation-0.75-tau20",
+      "section": "Phase 4 / rotation",
+      "description": "rotation-0.75 tau=20 survival",
+      "expected": "0.0",
+      "actual": "0.0",
+      "passed": true
+    },
+    {
+      "id": "phase4-rotation-0.75-tau30",
+      "section": "Phase 4 / rotation",
+      "description": "rotation-0.75 tau=30 survival",
+      "expected": "0.0",
+      "actual": "0.0",
+      "passed": true
+    },
+    {
+      "id": "phase4-subsidy-complete-failure",
+      "section": "Phase 4 / subsidy",
+      "description": "No subsidy configuration achieves survival",
+      "expected": "0/8",
+      "actual": "0/8",
+      "passed": true
+    },
+    {
+      "id": "phase4-score-tax-0.1-0.8-meanPerCapitaScore",
+      "section": "Phase 4 / institutional comparison",
+      "description": "tax-0.1-0.8 tau=20 meanPerCapitaScore",
+      "expected": "337.856",
+      "actual": "337.856",
+      "passed": true
+    },
+    {
+      "id": "phase4-score-tax-0.1-0.8-meanDefectorScore",
+      "section": "Phase 4 / institutional comparison",
+      "description": "tax-0.1-0.8 tau=20 meanDefectorScore",
+      "expected": "900.000",
+      "actual": "900.000",
+      "passed": true
+    },
+    {
+      "id": "phase4-score-tax-0.1-0.8-meanStabilizerScore",
+      "section": "Phase 4 / institutional comparison",
+      "description": "tax-0.1-0.8 tau=20 meanStabilizerScore",
+      "expected": "-224.287",
+      "actual": "-224.287",
+      "passed": true
+    },
+    {
+      "id": "phase4-score-rotation-0.25-meanPerCapitaScore",
+      "section": "Phase 4 / institutional comparison",
+      "description": "rotation-0.25 tau=20 meanPerCapitaScore",
+      "expected": "104.950",
+      "actual": "104.950",
+      "passed": true
+    },
+    {
+      "id": "phase4-score-rotation-0.25-meanDefectorScore",
+      "section": "Phase 4 / institutional comparison",
+      "description": "rotation-0.25 tau=20 meanDefectorScore",
+      "expected": "250.000",
+      "actual": "250.000",
+      "passed": true
+    },
+    {
+      "id": "phase4-score-rotation-0.25-meanStabilizerScore",
+      "section": "Phase 4 / institutional comparison",
+      "description": "rotation-0.25 tau=20 meanStabilizerScore",
+      "expected": "-40.099",
+      "actual": "-40.099",
+      "passed": true
+    }
+  ],
+  "passed": 68,
+  "total": 68,
+  "allPassed": true
+}

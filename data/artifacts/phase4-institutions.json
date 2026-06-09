@@ -1,0 +1,405 @@
+{
+  "summary": [
+    {
+      "institution": "none",
+      "tau": 20,
+      "replications": 500,
+      "survivalRate": 0,
+      "meanPerCapitaScore": 3.158,
+      "meanStabilizerScore": 2.374,
+      "meanDefectorScore": 3.942,
+      "meanScoreGap": -1.568
+    },
+    {
+      "institution": "none",
+      "tau": 30,
+      "replications": 500,
+      "survivalRate": 0,
+      "meanPerCapitaScore": 3.918,
+      "meanStabilizerScore": 1.184,
+      "meanDefectorScore": 6.652,
+      "meanScoreGap": -5.468
+    },
+    {
+      "institution": "tax-0.1-0.5",
+      "tau": 20,
+      "replications": 500,
+      "survivalRate": 1,
+      "meanPerCapitaScore": 334.337699999994,
+      "meanStabilizerScore": -231.32459999999818,
+      "meanDefectorScore": 899.9999999999872,
+      "meanScoreGap": -1131.3245999999854
+    },
+    {
+      "institution": "tax-0.1-0.5",
+      "tau": 30,
+      "replications": 500,
+      "survivalRate": 1,
+      "meanPerCapitaScore": 279.8912999999917,
+      "meanStabilizerScore": -340.2174000000003,
+      "meanDefectorScore": 899.9999999999872,
+      "meanScoreGap": -1240.2173999999854
+    },
+    {
+      "institution": "tax-0.1-0.8",
+      "tau": 20,
+      "replications": 500,
+      "survivalRate": 1,
+      "meanPerCapitaScore": 337.8564999999936,
+      "meanStabilizerScore": -224.28699999999793,
+      "meanDefectorScore": 899.9999999999872,
+      "meanScoreGap": -1124.286999999984
+    },
+    {
+      "institution": "tax-0.1-0.8",
+      "tau": 30,
+      "replications": 500,
+      "survivalRate": 1,
+      "meanPerCapitaScore": 282.52659999999196,
+      "meanStabilizerScore": -334.94680000000056,
+      "meanDefectorScore": 899.9999999999872,
+      "meanScoreGap": -1234.9467999999865
+    },
+    {
+      "institution": "tax-0.1-1.0",
+      "tau": 20,
+      "replications": 0,
+      "survivalRate": 0,
+      "meanPerCapitaScore": 0,
+      "meanStabilizerScore": 0,
+      "meanDefectorScore": 0,
+      "meanScoreGap": 0
+    },
+    {
+      "institution": "tax-0.1-1.0",
+      "tau": 30,
+      "replications": 0,
+      "survivalRate": 0,
+      "meanPerCapitaScore": 0,
+      "meanStabilizerScore": 0,
+      "meanDefectorScore": 0,
+      "meanScoreGap": 0
+    },
+    {
+      "institution": "tax-0.2-0.5",
+      "tau": 20,
+      "replications": 500,
+      "survivalRate": 1,
+      "meanPerCapitaScore": 269.815399999995,
+      "meanStabilizerScore": -260.3691999999975,
+      "meanDefectorScore": 799.9999999999955,
+      "meanScoreGap": -1060.3691999999876
+    },
+    {
+      "institution": "tax-0.2-0.5",
+      "tau": 30,
+      "replications": 500,
+      "survivalRate": 1,
+      "meanPerCapitaScore": 216.54799999999503,
+      "meanStabilizerScore": -366.90399999999823,
+      "meanDefectorScore": 799.9999999999955,
+      "meanScoreGap": -1166.903999999986
+    },
+    {
+      "institution": "tax-0.2-0.8",
+      "tau": 20,
+      "replications": 500,
+      "survivalRate": 1,
+      "meanPerCapitaScore": 276.8191999999949,
+      "meanStabilizerScore": -246.36159999999796,
+      "meanDefectorScore": 799.9999999999955,
+      "meanScoreGap": -1046.361599999988
+    },
+    {
+      "institution": "tax-0.2-0.8",
+      "tau": 30,
+      "replications": 500,
+      "survivalRate": 1,
+      "meanPerCapitaScore": 221.7247999999953,
+      "meanStabilizerScore": -356.55039999999786,
+      "meanDefectorScore": 799.9999999999955,
+      "meanScoreGap": -1156.5503999999862
+    },
+    {
+      "institution": "tax-0.2-1.0",
+      "tau": 20,
+      "replications": 0,
+      "survivalRate": 0,
+      "meanPerCapitaScore": 0,
+      "meanStabilizerScore": 0,
+      "meanDefectorScore": 0,
+      "meanScoreGap": 0
+    },
+    {
+      "institution": "tax-0.2-1.0",
+      "tau": 30,
+      "replications": 0,
+      "survivalRate": 0,
+      "meanPerCapitaScore": 0,
+      "meanStabilizerScore": 0,
+      "meanDefectorScore": 0,
+      "meanScoreGap": 0
+    },
+    {
+      "institution": "tax-0.3-0.5",
+      "tau": 20,
+      "replications": 500,
+      "survivalRate": 1,
+      "meanPerCapitaScore": 204.71690000000208,
+      "meanStabilizerScore": -290.5662000000024,
+      "meanDefectorScore": 700.0000000000014,
+      "meanScoreGap": -990.5662000000093
+    },
+    {
+      "institution": "tax-0.3-0.5",
+      "tau": 30,
+      "replications": 500,
+      "survivalRate": 1,
+      "meanPerCapitaScore": 153.09980000000175,
+      "meanStabilizerScore": -393.80040000000184,
+      "meanDefectorScore": 700.0000000000014,
+      "meanScoreGap": -1093.8004000000108
+    },
+    {
+      "institution": "tax-0.3-0.8",
+      "tau": 20,
+      "replications": 500,
+      "survivalRate": 1,
+      "meanPerCapitaScore": 214.47490000000226,
+      "meanStabilizerScore": -271.05020000000235,
+      "meanDefectorScore": 700.0000000000014,
+      "meanScoreGap": -971.0502000000091
+    },
+    {
+      "institution": "tax-0.3-0.8",
+      "tau": 30,
+      "replications": 500,
+      "survivalRate": 1,
+      "meanPerCapitaScore": 160.46590000000194,
+      "meanStabilizerScore": -379.0682000000017,
+      "meanDefectorScore": 700.0000000000014,
+      "meanScoreGap": -1079.0682000000097
+    },
+    {
+      "institution": "tax-0.3-1.0",
+      "tau": 20,
+      "replications": 0,
+      "survivalRate": 0,
+      "meanPerCapitaScore": 0,
+      "meanStabilizerScore": 0,
+      "meanDefectorScore": 0,
+      "meanScoreGap": 0
+    },
+    {
+      "institution": "tax-0.3-1.0",
+      "tau": 30,
+      "replications": 0,
+      "survivalRate": 0,
+      "meanPerCapitaScore": 0,
+      "meanStabilizerScore": 0,
+      "meanDefectorScore": 0,
+      "meanScoreGap": 0
+    },
+    {
+      "institution": "tax-0.5-0.5",
+      "tau": 20,
+      "replications": 500,
+      "survivalRate": 1,
+      "meanPerCapitaScore": 72.5615,
+      "meanStabilizerScore": -354.877,
+      "meanDefectorScore": 500,
+      "meanScoreGap": -854.877
+    },
+    {
+      "institution": "tax-0.5-0.5",
+      "tau": 30,
+      "replications": 500,
+      "survivalRate": 1,
+      "meanPerCapitaScore": 24.6785,
+      "meanStabilizerScore": -450.643,
+      "meanDefectorScore": 500,
+      "meanScoreGap": -950.643
+    },
+    {
+      "institution": "tax-0.5-0.8",
+      "tau": 20,
+      "replications": 500,
+      "survivalRate": 1,
+      "meanPerCapitaScore": 86.258,
+      "meanStabilizerScore": -327.484,
+      "meanDefectorScore": 500,
+      "meanScoreGap": -827.484
+    },
+    {
+      "institution": "tax-0.5-0.8",
+      "tau": 30,
+      "replications": 500,
+      "survivalRate": 1,
+      "meanPerCapitaScore": 35.6825,
+      "meanStabilizerScore": -428.635,
+      "meanDefectorScore": 500,
+      "meanScoreGap": -928.635
+    },
+    {
+      "institution": "tax-0.5-1.0",
+      "tau": 20,
+      "replications": 0,
+      "survivalRate": 0,
+      "meanPerCapitaScore": 0,
+      "meanStabilizerScore": 0,
+      "meanDefectorScore": 0,
+      "meanScoreGap": 0
+    },
+    {
+      "institution": "tax-0.5-1.0",
+      "tau": 30,
+      "replications": 0,
+      "survivalRate": 0,
+      "meanPerCapitaScore": 0,
+      "meanStabilizerScore": 0,
+      "meanDefectorScore": 0,
+      "meanScoreGap": 0
+    },
+    {
+      "institution": "rotation-0.25",
+      "tau": 20,
+      "replications": 500,
+      "survivalRate": 1,
+      "meanPerCapitaScore": 104.95025,
+      "meanStabilizerScore": -40.0995,
+      "meanDefectorScore": 250,
+      "meanScoreGap": -290.0995
+    },
+    {
+      "institution": "rotation-0.25",
+      "tau": 30,
+      "replications": 500,
+      "survivalRate": 1,
+      "meanPerCapitaScore": 104.84975,
+      "meanStabilizerScore": -40.3005,
+      "meanDefectorScore": 250,
+      "meanScoreGap": -290.3005
+    },
+    {
+      "institution": "rotation-0.5",
+      "tau": 20,
+      "replications": 500,
+      "survivalRate": 0,
+      "meanPerCapitaScore": 9.537,
+      "meanStabilizerScore": -1.3005,
+      "meanDefectorScore": 20.3745,
+      "meanScoreGap": -21.675
+    },
+    {
+      "institution": "rotation-0.5",
+      "tau": 30,
+      "replications": 500,
+      "survivalRate": 1,
+      "meanPerCapitaScore": 195.29,
+      "meanStabilizerScore": -109.42,
+      "meanDefectorScore": 500,
+      "meanScoreGap": -609.42
+    },
+    {
+      "institution": "rotation-0.75",
+      "tau": 20,
+      "replications": 500,
+      "survivalRate": 0,
+      "meanPerCapitaScore": 3.57125,
+      "meanStabilizerScore": 1.511,
+      "meanDefectorScore": 5.6315,
+      "meanScoreGap": -4.1205
+    },
+    {
+      "institution": "rotation-0.75",
+      "tau": 30,
+      "replications": 500,
+      "survivalRate": 0,
+      "meanPerCapitaScore": 11.9655,
+      "meanStabilizerScore": -5.32,
+      "meanDefectorScore": 29.251,
+      "meanScoreGap": -34.571
+    },
+    {
+      "institution": "subsidy-0.25",
+      "tau": 20,
+      "replications": 500,
+      "survivalRate": 0,
+      "meanPerCapitaScore": 3.158,
+      "meanStabilizerScore": 2.472,
+      "meanDefectorScore": 3.844,
+      "meanScoreGap": -1.372
+    },
+    {
+      "institution": "subsidy-0.25",
+      "tau": 30,
+      "replications": 500,
+      "survivalRate": 0,
+      "meanPerCapitaScore": 3.918,
+      "meanStabilizerScore": 1.52575,
+      "meanDefectorScore": 6.31025,
+      "meanScoreGap": -4.7845
+    },
+    {
+      "institution": "subsidy-0.5",
+      "tau": 20,
+      "replications": 500,
+      "survivalRate": 0,
+      "meanPerCapitaScore": 3.158,
+      "meanStabilizerScore": 2.57,
+      "meanDefectorScore": 3.746,
+      "meanScoreGap": -1.176
+    },
+    {
+      "institution": "subsidy-0.5",
+      "tau": 30,
+      "replications": 500,
+      "survivalRate": 0,
+      "meanPerCapitaScore": 3.918,
+      "meanStabilizerScore": 1.8675,
+      "meanDefectorScore": 5.9685,
+      "meanScoreGap": -4.101
+    },
+    {
+      "institution": "subsidy-0.75",
+      "tau": 20,
+      "replications": 500,
+      "survivalRate": 0,
+      "meanPerCapitaScore": 3.158,
+      "meanStabilizerScore": 2.668,
+      "meanDefectorScore": 3.648,
+      "meanScoreGap": -0.98
+    },
+    {
+      "institution": "subsidy-0.75",
+      "tau": 30,
+      "replications": 500,
+      "survivalRate": 0,
+      "meanPerCapitaScore": 3.918,
+      "meanStabilizerScore": 2.20925,
+      "meanDefectorScore": 5.62675,
+      "meanScoreGap": -3.4175
+    },
+    {
+      "institution": "subsidy-1.0",
+      "tau": 20,
+      "replications": 0,
+      "survivalRate": 0,
+      "meanPerCapitaScore": 0,
+      "meanStabilizerScore": 0,
+      "meanDefectorScore": 0,
+      "meanScoreGap": 0
+    },
+    {
+      "institution": "subsidy-1.0",
+      "tau": 30,
+      "replications": 0,
+      "survivalRate": 0,
+      "meanPerCapitaScore": 0,
+      "meanStabilizerScore": 0,
+      "meanDefectorScore": 0,
+      "meanScoreGap": 0
+    }
+  ],
+  "totalRows": 20000
+}
